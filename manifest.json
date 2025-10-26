@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Decision Matrix Pro",
-  "version": "2.0",
+  "version": "3.0",
   "description": "یک ابزار حرفه‌ای و مدرن برای تصمیم‌گیری بر اساس مدل ماتریس تصمیم.",
   "action": {
     "default_popup": "popup.html",

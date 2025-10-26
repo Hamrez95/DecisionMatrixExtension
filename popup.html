@@ -9,10 +9,12 @@
 <body>
     <div id="app">
         <header>
-            <h1>ماتریس تصمیم</h1>
+            <input type="text" id="decision-title-input" placeholder="عنوان تصمیم‌گیری...">
             <div class="actions">
+                <button id="save-to-history" title="ذخیره در تاریخچه">💾 ذخیره</button>
                 <button id="export-csv" title="خروجی CSV">CSV</button>
                 <button id="copy-results" title="کپی نتایج">Copy</button>
+                <button id="reset-all" title="شروع مجدد">🔄 Reset</button>
             </div>
         </header>
 
@@ -40,6 +42,13 @@
                 <h2>نتایج نهایی</h2>
                 <div id="results-container">
                      <p class="placeholder">نتایج پس از امتیازدهی در اینجا نمایش داده می‌شوند.</p>
+                </div>
+            </div>
+            
+            <div id="history-section" class="full-width-column">
+                <h2>تاریخچه تصمیمات</h2>
+                <div id="history-list">
+                    <p class="placeholder">تصمیمات ذخیره شده در اینجا نمایش داده می‌شوند.</p>
                 </div>
             </div>
         </main>
