@@ -2,45 +2,46 @@
 <html lang="fa" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <title>Decision Matrix Helper</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decision Matrix Pro</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
+    <div id="app">
         <header>
-            <h1>ماتریس تصمیم‌گیری</h1>
-            <p>معیارها و گزینه‌های خود را برای تصمیم‌گیری وارد کنید.</p>
+            <h1>ماتریس تصمیم</h1>
+            <div class="actions">
+                <button id="export-csv" title="خروجی CSV">CSV</button>
+                <button id="copy-results" title="کپی نتایج">Copy</button>
+            </div>
         </header>
 
         <main>
-            <div class="input-section">
-                <!-- بخش تعریف معیارها -->
-                <div id="criteria-container" class="input-group">
-                    <h2>معیارها و وزن آن‌ها</h2>
-                    <div class="criterion-item">
-                        <input type="text" placeholder="نام معیار (مثال: هزینه)" class="criterion-name">
-                        <input type="number" placeholder="وزن (۱-۱۰)" class="criterion-weight" min="1" max="10">
-                    </div>
-                </div>
-                <button id="add-criterion-btn" class="btn-secondary">+ افزودن معیار</button>
-
-                <!-- بخش تعریف گزینه‌ها -->
-                <div id="alternatives-container" class="input-group">
-                    <h2>گزینه‌ها</h2>
-                    <div class="alternative-item">
-                        <input type="text" placeholder="نام گزینه (مثال: انتخاب الف)" class="alternative-name">
-                    </div>
-                </div>
-                <button id="add-alternative-btn" class="btn-secondary">+ افزودن گزینه</button>
+            <div class="column">
+                <h2>معیارها (Criteria)</h2>
+                <div id="criteria-list" class="list-container"></div>
+                <button id="add-criteria" class="add-btn">+ افزودن معیار</button>
             </div>
 
-            <button id="generate-table-btn" class="btn-primary">ساخت جدول امتیازدهی</button>
+            <div class="column">
+                <h2>گزینه‌ها (Alternatives)</h2>
+                <div id="alternatives-list" class="list-container"></div>
+                <button id="add-alternative" class="add-btn">+ افزودن گزینه</button>
+            </div>
 
-            <!-- جدول امتیازدهی اینجا ساخته می‌شود -->
-            <div id="matrix-container"></div>
+            <div class="full-width-column">
+                <h2>ماتریس امتیازدهی</h2>
+                <div id="score-matrix-container">
+                    <p class="placeholder">برای نمایش ماتریس، حداقل یک معیار و یک گزینه اضافه کنید.</p>
+                </div>
+            </div>
 
-            <!-- نتایج اینجا نمایش داده می‌شود -->
-            <div id="results-container"></div>
+            <div class="full-width-column">
+                <h2>نتایج نهایی</h2>
+                <div id="results-container">
+                     <p class="placeholder">نتایج پس از امتیازدهی در اینجا نمایش داده می‌شوند.</p>
+                </div>
+            </div>
         </main>
     </div>
     <script src="script.js"></script>
