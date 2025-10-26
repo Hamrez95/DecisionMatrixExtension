@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700&display=swap');
+
+:root {
+    --bg-color: #1a1a1a;
+    --surface-color: #2c2c2c;
+    --primary-color: #00aaff;
+    --text-color: #e0e0e0;
+    --text-secondary-color: #a0a0a0;
+    --border-color: #444;
+}
+
+body {
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    width: 600px;
+    margin: 0;
+    padding: 16px;
+    direction: rtl;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+header {
+    text-align: center;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 10px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 24px;
+    color: var(--primary-color);
+}
+
+header p {
+    margin: 5px 0 0;
+    color: var(--text-secondary-color);
+}
+
+.input-section {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.input-group {
+    background-color: var(--surface-color);
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.input-group h2 {
+    margin-top: 0;
+    font-size: 16px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+}
+
+.criterion-item, .alternative-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.criterion-item input {
+    flex: 1;
+}
+
+input[type="text"], input[type="number"] {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 10px;
+    font-family: 'Vazirmatn', sans-serif;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+button {
+    font-family: 'Vazirmatn', sans-serif;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: #fff;
+    width: 100%;
+    font-size: 16px;
+}
+
+.btn-primary:hover {
+    background-color: #0088cc;
+}
+
+.btn-secondary {
+    background-color: var(--surface-color);
+    color: var(--primary-color);
+    border: 1px solid var(--primary-color);
+}
+
+.btn-secondary:hover {
+    background-color: #3a3a3a;
+}
+
+#matrix-container table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#matrix-container th, #matrix-container td {
+    border: 1px solid var(--border-color);
+    padding: 10px;
+    text-align: center;
+}
+
+#matrix-container th {
+    background-color: #333;
+}
+
+#matrix-container input {
+    width: 60px;
+    text-align: center;
+    padding: 8px;
+}
+
+#results-container {
+    margin-top: 20px;
+    background-color: var(--surface-color);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#results-container h2 {
+    margin-top: 0;
+    color: var(--primary-color);
+}
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 16px;
+}
+.result-item:last-child {
+    border-bottom: none;
+}
+.result-item .rank {
+    font-weight: bold;
+}
+.result-item .score {
+    font-weight: bold;
+    color: var(--primary-color);
+}
